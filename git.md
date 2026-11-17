@@ -102,3 +102,36 @@ git checkout
 ```bash
 git switch main
 ```
+## ისტორიიდან ფაილის წამოღება მიმდინარე "ქომიტში"
+```bash
+git restore --source=90bfcdb main.js
+```
+## ერთდროულად დამატება და დაქომიტება
+```bash
+git commit -am "შევცვალე არსებული ფაილები"
+```
+## ბოლო ქომიტის რედაქტირება
+```bash
+git commit --amend -m "აქ ვწერ ჩასწორებულ, სწორ მესიჯს"
+```
+# Untracked ფაილების ამოშლა
+## უსაფრთხო რეჟიმი (Dry Run)
+```bash
+git clean -n
+```
+## ნამდვილი წაშლა (Force): წაშლის მხოლოდ Untracked ფაილებს:
+```bash
+git clean -f
+```
+## ფოლდერებიანად წაშლა:
+```bash
+git clean -fd
+``` 
+## ლოკალურ რეპოზიტორიში GitHub-ის მიბმა
+```bash
+git remote add origin https://github.com/username/api-test.git
+``` 
+## ლოკალურად "დაქომიტებული" ცვლილებების ატვირთვა GitHub-ზე
+```bash
+git push -u origin main
+``` 
